@@ -43,6 +43,8 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'rest_framework',
+    'computed_property',
+    'rangefilter',
     'corsheaders',
     'django_filters',
     'users',
